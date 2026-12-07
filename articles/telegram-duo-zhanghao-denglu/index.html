@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#1a2744">
+<title>Telegram 多账号怎么同时登录？手机、电脑、网页版的多开方案 - TG账号批发网</title>
+<meta name="description" content="Telegram 本身支持多设备同时在线，也支持在一个客户端里添加多个账号。这篇讲清官方方案怎么用、桌面端怎么多开、网页版怎么并行，以及第三方多开工具的风险在哪。">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="author" content="tgzhanghao.github.io">
+<link rel="canonical" href="https://tgzhanghao.github.io/articles/telegram-duo-zhanghao-denglu/">
+<link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/images/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="TG账号批发网">
+<meta property="og:title" content="Telegram 多账号怎么同时登录？手机、电脑、网页版的多开方案">
+<meta property="og:description" content="Telegram 本身支持多设备同时在线，也支持在一个客户端里添加多个账号。这篇讲清官方方案怎么用、桌面端怎么多开、网页版怎么并行，以及第三方多开工具的风险在哪。">
+<meta property="og:url" content="https://tgzhanghao.github.io/articles/telegram-duo-zhanghao-denglu/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{
+  "@context":"https://schema.org",
+  "@graph":[
+    {"@type":"Article","headline":"Telegram 多账号怎么同时登录？手机、电脑、网页版的多开方案","description":"Telegram 本身支持多设备同时在线，也支持在一个客户端里添加多个账号。这篇讲清官方方案怎么用、桌面端怎么多开、网页版怎么并行，以及第三方多开工具的风险在哪。","datePublished":"2026-12-07","dateModified":"2026-12-07","inLanguage":"zh-CN","mainEntityOfPage":{"@type":"WebPage","@id":"https://tgzhanghao.github.io/articles/telegram-duo-zhanghao-denglu/"},"author":{"@type":"Organization","name":"TG账号批发网"},"publisher":{"@type":"Organization","name":"TG账号批发网","url":"https://tgzhanghao.github.io/"}},
+    {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://tgzhanghao.github.io/"},{"@type":"ListItem","position":2,"name":"账号教程","item":"https://tgzhanghao.github.io/articles/"},{"@type":"ListItem","position":3,"name":"Telegram 多账号怎么同时登录？手机、电脑、网页版的多开方案","item":"https://tgzhanghao.github.io/articles/telegram-duo-zhanghao-denglu/"}]}
+  ]
+}</script>
+<style>
+:root{--bg:#1a2744;--bg-deep:#141d33;--bg-card:#223156;--bg-elev:#2a3d68;--line:rgba(255,255,255,.08);--line-strong:rgba(255,255,255,.16);--text:#f4f7ff;--text-soft:#b8c4dd;--muted:#7e8ba7;--brand:#ff8a4c;--brand-2:#e85d2f;--radius:16px;--shadow:0 20px 50px -28px rgba(0,0,0,.8)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.85;-webkit-font-smoothing:antialiased;overflow-x:hidden;position:relative;padding-bottom:0}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 15% 8%,rgba(255,138,76,.16),transparent 45%),radial-gradient(circle at 88% 85%,rgba(61,220,151,.09),transparent 50%);pointer-events:none}
+a{text-decoration:none;color:inherit}
+img,svg{display:block;max-width:100%}
+.wrap{width:min(1120px,92%);margin:0 auto}
+header{position:sticky;top:0;z-index:60;background:rgba(20,29,51,.9);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;height:70px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo .mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;box-shadow:0 8px 20px -8px rgba(255,138,76,.8)}
+.logo .mark svg{width:22px;height:22px;fill:#fff}
+.logo .txt{display:flex;flex-direction:column;line-height:1.2}
+.logo .txt b{font-size:16px}
+.logo .txt span{font-size:10px;color:var(--muted);letter-spacing:.12em}
+.nav-links{display:flex;gap:26px;font-size:15px;color:var(--text-soft)}
+.nav-links a:hover{color:var(--brand)}
+.nav-right{display:flex;align-items:center;gap:12px}
+.btn-top{display:inline-flex;align-items:center;justify-content:center;height:40px;padding:0 20px;border-radius:999px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:700;font-size:14px;white-space:nowrap;box-shadow:0 12px 26px -14px rgba(255,138,76,.8)}
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;z-index:99;background:transparent}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--brand),var(--brand-2))}
+main{padding:34px 0 10px}
+.crumb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--muted);font-size:13px;margin-bottom:20px}
+.crumb a:hover{color:var(--brand)}
+.crumb span{opacity:.5}
+article.post{max-width:800px;margin:0 auto;background:linear-gradient(180deg,var(--bg-card),var(--bg-deep));border:1px solid var(--line);border-radius:22px;padding:38px 40px 34px;box-shadow:var(--shadow)}
+.post-head .cat{display:inline-flex;align-items:center;height:26px;padding:0 12px;border-radius:999px;background:rgba(255,138,76,.14);border:1px solid rgba(255,138,76,.3);color:var(--brand);font-size:12px;font-weight:700}
+.post-head h1{font-size:32px;line-height:1.35;margin:16px 0 14px;letter-spacing:-.01em}
+.post-meta{display:flex;flex-wrap:wrap;gap:14px;color:var(--muted);font-size:13px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.post-body{padding-top:24px;font-size:16.5px;color:var(--text-soft)}
+.post-body p{margin:0 0 18px}
+.post-body h2{font-size:22px;color:var(--text);margin:34px 0 14px;padding-left:13px;border-left:4px solid var(--brand);line-height:1.4}
+.post-body h3{font-size:18px;color:var(--text);margin:26px 0 10px}
+.post-body strong{color:var(--brand-3);font-weight:700}
+.post-body ul,.post-body ol{margin:0 0 18px;padding-left:22px}
+.post-body li{margin:6px 0}
+.post-body hr{border:0;height:1px;background:var(--line-strong);margin:30px 0}
+.post-body a{color:var(--brand);border-bottom:1px solid rgba(255,138,76,.4)}
+.post-body table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;display:block;overflow-x:auto}
+.post-body th,.post-body td{border:1px solid var(--line-strong);padding:10px 12px;text-align:left;white-space:nowrap}
+.post-body th{background:var(--bg-elev);color:var(--text)}
+.post-cta{margin-top:34px;padding:26px 26px 24px;border-radius:18px;background:linear-gradient(135deg,rgba(255,138,76,.16),rgba(232,93,47,.08));border:1px solid rgba(255,138,76,.32);text-align:center}
+.post-cta h3{font-size:19px;margin-bottom:8px}
+.post-cta p{color:var(--text-soft);font-size:14.5px;margin-bottom:16px}
+.post-cta .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 26px;border-radius:999px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:700;box-shadow:0 14px 30px -16px rgba(255,138,76,.9)}
+.related{max-width:800px;margin:34px auto 0}
+.related h2{font-size:18px;margin-bottom:16px;color:var(--text)}
+.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rel-card{padding:18px;border-radius:14px;background:var(--bg-card);border:1px solid var(--line);transition:.18s}
+.rel-card:hover{border-color:rgba(255,138,76,.45);transform:translateY(-2px)}
+.rel-card .tag{font-size:11px;color:var(--brand);font-weight:700}
+.rel-card b{display:block;font-size:14.5px;line-height:1.5;margin:6px 0}
+.rel-card p{font-size:12.5px;color:var(--muted);line-height:1.6}
+footer{border-top:1px solid var(--line);margin-top:50px;padding:26px 0;color:var(--muted);font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+footer a:hover{color:var(--brand)}
+.mobile-buy{display:none}
+@media(max-width:820px){
+  .nav-links{display:none}
+  .logo .txt span{display:none}
+  article.post{padding:26px 20px;border-radius:18px}
+  .post-head h1{font-size:24px}
+  .post-body{font-size:16px}
+  .post-body h2{font-size:20px}
+  .related-grid{grid-template-columns:1fr}
+  main{padding-top:22px}
+  body{padding-bottom:66px}
+  .mobile-buy{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:80;background:rgba(20,29,51,.96);border-top:1px solid var(--line-strong);padding:10px 14px;gap:10px;align-items:center;backdrop-filter:blur(16px)}
+  .mobile-buy .price{font-size:12px;color:var(--muted);line-height:1.4}
+  .mobile-buy .price b{display:block;color:var(--brand);font-size:16px}
+  .mobile-buy a{flex:1;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+}
+</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i id="bar"></i></div>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/" aria-label="TG账号批发网">
+  <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21.9 4.1c-.3-1-1.2-1.3-2.1-1L2.7 10c-1.1.4-1.1 1.1-.2 1.4l4.4 1.4 1.7 5.4c.2.6.4.7 1 .7.5 0 .7-.2 1-.5l2.2-2.1 4.5 3.3c.8.5 1.4.2 1.6-.8l2.9-13.6c.3-1.2-.2-1.8-.9-2.1z"/></svg></span>
+  <span class="txt"><b>TG账号批发网</b><span>TGZHANGHAO.GITHUB.IO</span></span>
+</a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/#products">TG账号购买</a>
+      <a href="/articles/">账号教程</a>
+      <a href="/#faq">常见问题</a>
+    </nav>
+    <div class="nav-right"><a class="btn-top" href="https://shop.xinkonyun.cc/" target="_blank" rel="nofollow sponsored noopener noreferrer">立即购买</a></div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <nav class="crumb" aria-label="面包屑">
+      <a href="/">首页</a><span>/</span><a href="/articles/">账号教程</a><span>/</span><em style="font-style:normal;color:var(--text-soft)">购买指南</em>
+    </nav>
+
+    <article class="post">
+      <div class="post-head">
+        <span class="cat">使用教程</span>
+        <h1>Telegram 多账号怎么同时登录？手机、电脑、网页版的多开方案</h1>
+        <div class="post-meta">
+          <span>更新于 2026-12-07</span>
+          <span>约 7 分钟阅读</span>
+          <span>TG账号批发网</span>
+        </div>
+      </div>
+      <div class="post-body">
+<p>
+做跨境业务、社群运营或者需要区分工作和生活的人，手上往往不止一个 Telegram 账号。切来切去很麻烦，能不能同时在线，是问得最多的一个问题。
+</p>
+<p>
+答案是能，而且官方就支持。问题在于很多人用的是第三方多开工具，把本来简单的事搞复杂了，还带来封号风险。
+</p>
+<h2>官方支持的多设备同时在线</h2>
+<p>
+Telegram 的多设备逻辑和其他聊天软件不太一样。它允许同一个账号在多个设备上同时在线，消息实时同步，不区分主设备和从设备。
+</p>
+<p>
+具体能登几个：一部手机，加上若干桌面端和网页端会话。手机是主设备，桌面和网页属于附属会话，数量有上限，超出后最早登录的会话会被挤下线。
+</p>
+<p>
+这个机制的好处是不用来回切换。手机、办公室电脑、家里电脑可以同时挂着同一个号，任何一台上发的消息，其他设备立刻能看到。
+</p>
+<p>
+管理入口在「设置 → 设备」或者「设置 → 隐私与安全 → 活跃会话」。里面列出所有正在登录的设备，显示设备类型、位置、登录时间。发现有陌生设备，点进去选「终止会话」，那台设备立刻下线。
+</p>
+<p>
+建议每个月看一次这个列表。买来的账号尤其要看，有些号在流转过程中被登录过，设备列表里会留记录。
+</p>
+<h2>一个客户端里加多个账号</h2>
+<p>
+这是最省事的官方方案，不用装任何额外工具。
+</p>
+<p>
+<strong>手机端（iOS / 安卓）：</strong> 点左上角菜单或者右下角设置，找到「添加账号」，按提示输入手机号登录第二个号。添加完成后，头像旁边会出现切换入口，点一下就能在账号之间跳。
+</p>
+<p>
+数量上，官方客户端一般允许添加三个账号。对大多数人够用了，工作号、生活号、业务号各一个。
+</p>
+<p>
+<strong>桌面端：</strong> 左下角点自己的头像或者用户名，菜单里有「添加账号」。桌面版支持在多个账号之间快速切换，每个账号的聊天列表是独立的，不会混在一起。
+</p>
+<p>
+多账号状态下有几个设置值得调：
+</p>
+<ul><li>给每个账号设不同的头像，切换时一眼能分清</li><li>关掉不常用账号的通知，只留主要的那个</li><li>用「文件夹」功能给不同账号的聊天分类</li><li>每个账号单独设两步验证密码，别用同一个</li></ul>
+<h2>桌面端真正的多开</h2>
+<p>
+有人需要同时看到两个账号的界面，不想来回切。这种情况要用多开。
+</p>
+<p>
+<strong>Windows 便携版。</strong> 官方提供 Portable 版本，解压即用，数据存在程序目录里。把压缩包解压到两个不同的文件夹，就得到两个完全独立的客户端，各自登录不同账号，可以同时开着。
+</p>
+<p>
+<strong>macOS。</strong> 官方客户端默认单实例。可行的办法是复制一份 App，改掉 Bundle ID 后用不同账号登录，或者用不同的系统用户。操作门槛比 Windows 高一些。
+</p>
+<p>
+<strong>Linux。</strong> 用不同的配置目录启动，或者用容器隔离，比复制程序更干净。
+</p>
+<p>
+便携版多开是目前最稳的桌面方案，因为用的是官方客户端，只是数据目录分开，不涉及改包。
+</p>
+<h2>网页版并行</h2>
+<p>
+网页版的多开最简单，不依赖任何工具。
+</p>
+<p>
+不同的浏览器各登一个号，Chrome 登 A，Edge 登 B，Firefox 登 C。或者同一个浏览器用不同的用户配置文件，每个配置文件是独立的环境。
+</p>
+<p>
+无痕窗口也能用，但关掉就退出登录，每次要重新扫码或者输验证码，适合临时用一下。
+</p>
+<p>
+网页版的限制是功能比客户端少，大文件传输、部分设置项不可用。长期挂着还是用桌面客户端。
+</p>
+<h2>第三方多开工具的风险</h2>
+<p>
+应用商店里那些「Telegram 多开助手」「无限多开」的工具，原理大多是改包名、改签名，让系统认为是另一个应用。
+</p>
+<p>
+风险有三个：
+</p>
+<p>
+<strong>账号被盗。</strong> 改包的应用可以拿到你输入的手机号、验证码、两步验证密码。这类工具是钓鱼的重灾区。
+</p>
+<p>
+<strong>被判定异常。</strong> 非官方客户端会向服务器发送异常的设备信息，Telegram 对这类客户端有识别机制，轻则要求重新验证，重则限制账号。
+</p>
+<p>
+<strong>更新滞后。</strong> 官方客户端更新后，改包版本往往跟不上，功能缺失、消息不同步、甚至无法登录。
+</p>
+<p>
+如果只是想在手机上多登几个号，优先用官方客户端的「添加账号」功能，三个位置基本够用。真需要更多，用第二台设备，比装改包工具安全得多。
+</p>
+<h2>多账号运营的环境隔离</h2>
+<p>
+如果是批量运营，光多开不够，还要做环境隔离。
+</p>
+<p>
+<strong>IP 隔离。</strong> 同一 IP 下登录十几个号，是最明显的批量特征。一个号一个出口，或者至少分组错开。
+</p>
+<p>
+<strong>设备隔离。</strong> 同一台设备登录太多账号，设备指纹会关联。用多台设备，或者用不同的浏览器配置文件。
+</p>
+<p>
+<strong>行为错开。</strong> 不要同一时间让所有号做同样的动作。发消息、加群、点赞的时间随机化。
+</p>
+<p>
+<strong>内容差异化。</strong> 同一段话发到多个号，很容易被识别。要发就改写。
+</p>
+<p>
+<strong>恢复邮箱不要共用。</strong> 多个账号绑同一个恢复邮箱，等于把它们在数据层面绑在一起。一个号出问题，做关联分析时其他号也会被带出来。每个号单独准备邮箱，或者至少按批次分组使用，不要所有号共用同一个。
+</p>
+<h2>切换账号时容易踩的坑</h2>
+<p>
+<strong>消息不同步。</strong> 切换账号后看不到新消息，通常是通知设置的问题。检查每个账号的通知权限是不是都开了。
+</p>
+<p>
+<strong>验证码发到旧设备。</strong> 登录新设备时，验证码会发到已登录的设备上，而不是短信。如果旧设备不在手边，选「通过短信发送验证码」。
+</p>
+<p>
+<strong>两步验证密码记混。</strong> 多个账号各设一个密码，很容易记混。建议用密码管理器统一存，或者设成有规律的组合。
+</p>
+<p>
+<strong>误踢自己的设备。</strong> 清理活跃会话时看错设备，把自己的电脑踢了。踢之前核对设备名称和登录地点。
+</p>
+<p>
+<strong>退出登录不等于注销。</strong> 退出只是这台设备下线，账号还在。要彻底停用，得走注销流程，而且注销有冷却期。
+</p>
+<h2>换手机时怎么迁移</h2>
+<p>
+换手机的人比想象中多，退一步说，手机丢了、被偷、系统更新失败要重装，都属于换机。
+</p>
+<p>
+Telegram 的数据在云端，聊天记录和群组不会因为换手机丢失，但有几个地方要手动处理：
+</p>
+<p>
+<strong>先在旧手机上确认账号能正常登录。</strong> 如果旧手机还能用，先在上面把需要的资料下载好，尤其是 Telegram Passport 里保存的证件信息。
+</p>
+<p>
+<strong>新手机上登录时选「从已有账号登录」还是短信验证码。</strong> 有旧设备在手，用扫码登录更快，也不会占用短信验证码的次数。
+</p>
+<p>
+<strong>登录后检查活跃会话。</strong> 旧手机确认不用了，在「设置 → 设备」里把旧设备的会话终止掉。不终止的话，别人拿到旧手机就能直接进你的号。
+</p>
+<p>
+<strong>群组和频道的置顶通知要重新设置一遍。</strong> Telegram 的通知设置是按设备存的，换手机后新设备是默认值，重要群组要重新置顶。
+</p>
+<p>
+<strong>两步验证的密码要记得住。</strong> 换手机时如果用短信验证码登录，而账号开了两步验证，还需要输入两步验证密码。这个密码不是手机号，是单独设置的，别和手机验证码搞混。
+</p>
+<h2>一套实用的配置</h2>
+<p>
+给一个可以直接照抄的方案：
+</p>
+<p>
+手机装官方客户端，添加三个账号，主号开通知，其余两个静音。
+</p>
+<p>
+办公室电脑装官方客户端，登录主号和业务号，用便携版再开一个实例登第三个号。
+</p>
+<p>
+浏览器留一个网页版做备用，需要临时查消息时用。
+</p>
+<p>
+所有账号都开两步验证，密码存在密码管理器里。每月检查一次活跃会话，清掉不认识的设备。
+</p>
+<p>
+这套配置不需要任何第三方工具，覆盖了绝大多数多账号场景，也没有额外的封号风险。
+</p>
+<p>
+相关阅读：<a href="/articles/telegram-zhanghao-feng-shensu/">Telegram 账号被封怎么申诉？SpamBot 查询与解封的全流程</a>、<a href="/articles/telegram-yincang-shoujihao/">Telegram 手机号能不能隐藏？隐私设置操作说明</a>、<a href="/articles/telegram-saoma-denglu/">Telegram 扫码登录怎么用</a>。
+</p>
+      </div>
+
+      <div class="post-cta">
+        <h3>需要现成可用的 TG 账号？</h3>
+        <p>全新号、精选老号、Premium 会员号现货，零售与批发均可，付款后自动发货。</p>
+        <a class="btn" href="https://shop.xinkonyun.cc/" target="_blank" rel="nofollow sponsored noopener noreferrer">前往商城选购</a>
+      </div>
+    </article>
+
+    <section class="related">
+      <h2>相关阅读</h2>
+      <div class="related-grid">
+<a class="rel-card" href="/articles/telegram-zhanghao-feng-shensu/">
+  <span class="tag">账号安全</span>
+  <b>Telegram 账号被封怎么申诉？SpamBot 查询与解封的全流程</b>
+  <p>账号被限制发消息、加不了群、提示号码被封，三种情况的处理路径完全不同。这篇讲清怎么用 SpamBot 查状态、申诉怎么写、多久有结果、什么情况根本申诉不了。</p>
+</a><a class="rel-card" href="/articles/telegram-saoma-denglu/">
+  <span class="tag">使用教程</span>
+  <b>Telegram扫码登录怎么用？手机和电脑登录方法详解</b>
+  <p>桌面端扫码登录 Telegram 的前提条件、具体步骤，以及二维码一直转圈、提示失效时的处理方法。</p>
+</a><a class="rel-card" href="/articles/telegram-yincang-shoujihao/">
+  <span class="tag">隐私设置</span>
+  <b>Telegram能不能关闭手机号？隐私设置与隐藏手机号操作说明</b>
+  <p>Telegram 不能解绑手机号，但可以隐藏号码。隐私设置里谁能看到、怎么改、改完要注意什么，一次说明白。</p>
+</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 tgzhanghao.github.io · TG账号批发网</p>
+    <p>本站与 Telegram 官方无关联，内容仅供学习参考，请合规使用。</p>
+  </div>
+</footer>
+
+<div class="mobile-buy">
+  <div class="price">TG账号<b>现货直发</b></div>
+  <a href="https://shop.xinkonyun.cc/" target="_blank" rel="nofollow sponsored noopener noreferrer">立即购买</a>
+</div>
+
+<script>
+(function(){
+  var bar=document.getElementById('bar');
+  function upd(){
+    var h=document.documentElement, max=h.scrollHeight-h.clientHeight;
+    if(bar) bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';
+  }
+  window.addEventListener('scroll',upd,{passive:true});
+  window.addEventListener('resize',upd);
+  upd();
+})();
+</script>
+</body>
+</html>

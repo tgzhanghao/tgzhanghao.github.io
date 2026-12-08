@@ -55,6 +55,8 @@ image: /assets/images/telegram-saoma-denglu-cover.webp
 
 需要注意的是，二维码有时效性。如果长时间没有扫码，二维码可能会自动刷新。刷新后需要重新用手机扫描新的二维码。
 
+![电脑端扫码怎么登](/assets/images/2026-10-26-telegram-saoma-denglu-steps.webp)
+
 ## 网页版扫码登录的区别
 
 Telegram网页版（web.telegram.org）也支持扫码登录，但操作方式略有不同。
@@ -122,6 +124,8 @@ Telegram网页版（web.telegram.org）也支持扫码登录，但操作方式�
 **注意验证码保护**
 
 虽然扫码登录不需要验证码，但账号的初始登录和某些安全操作仍然需要验证码。如果有人试图登录你的账号，你收到的验证码应该立即删除，不要告诉任何人。
+
+![扫码登录的三个安全点](/assets/images/2026-10-26-telegram-saoma-denglu-warn.webp)
 
 ## 不同操作系统下的扫码登录
 

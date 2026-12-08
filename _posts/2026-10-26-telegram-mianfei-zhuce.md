@@ -71,6 +71,8 @@ Telegram免费注册的具体步骤
 
 设置完成后，Telegram会显示「欢迎使用」页面，注册流程就结束了。
 
+![注册前要准备的东西](/assets/images/2026-10-26-telegram-mianfei-zhuce-steps.webp)
+
 ## 验证码收不到怎么办
 
 这是注册过程中最常见的卡点。验证码收不到，通常不是Telegram的问题，而是短信通道或手机设置的问题。
@@ -112,6 +114,8 @@ Telegram免费注册的具体步骤
 **用户名注册失败**
 
 输入用户名时提示「已被占用」，换一个就行。如果想保留一个特定的用户名，可以试试加数字后缀（如username123）或者调整拼写。
+
+![注册时最常卡住的地方](/assets/images/2026-10-26-telegram-mianfei-zhuce-warn.webp)
 
 ## Telegram注册后建议立即做的事
 

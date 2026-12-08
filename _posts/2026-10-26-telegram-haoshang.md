@@ -89,6 +89,8 @@ image: /assets/images/telegram-haoshang-cover.webp
 
 **价格虚高** 是另一个问题。同一个类型的账号，不同号商的价格可能差好几倍。贵的不一定好，便宜的也不一定差。关键是确认账号的真实状态，不要被「老号」「企业号」这些标签迷惑。
 
+![挑号商最常问的四件事](/assets/images/2026-10-26-telegram-haoshang-faq.webp)
+
 ## 买号和自己注册的区别
 
 很多人会问：既然有号商，为什么不自己注册？
@@ -98,6 +100,8 @@ image: /assets/images/telegram-haoshang-cover.webp
 另外，自己注册的是全新账号，功能上有各种限制，不适合做营销或者社群运营。而号商提供的老号，功能限制少，更适合特定用途。
 
 但自己注册也有优势：**账号完全属于自己**，不存在被找回的风险，安全性更高。如果你的手机号资源充足，自己注册其实是更稳妥的选择。
+
+![买号和自注册差在哪](/assets/images/2026-10-26-telegram-haoshang-compare.webp)
 
 ## 几个常见的误区
 

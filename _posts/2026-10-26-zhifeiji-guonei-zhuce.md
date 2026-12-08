@@ -10,11 +10,14 @@ tags:
 description: 国内网络环境下注册纸飞机的完整流程：客户端下载、网络准备、验证码接收和注册后的首次安全设置。
 source_url: https://tgzhanghao.github.io/articles/zhifeiji-guonei-zhuce/
 sitemap: false
+image: /assets/images/zhifeiji-guonei-zhuce-cover.webp
 ---
 
 在国内注册纸飞机（Telegram）账号，和在国外注册最大的区别不在于注册步骤本身，而在于网络环境和验证码接收这两个环节。很多人按照网上的教程操作到一半就卡住了——要么打不开注册页面，要么收不到验证码，要么验证完就显示账号被封。
 
 下面把国内注册纸飞机的完整流程拆开讲清楚，包括需要准备什么、每一步具体怎么做、遇到卡点该怎么处理。
+
+![纸飞机国内注册教程：从网络环境到验证码接收的完整流程 · 封面图](/assets/images/zhifeiji-guonei-zhuce-cover.webp)
 
 ## 注册之前先把网络问题解决
 
@@ -29,7 +32,9 @@ sitemap: false
 
 连接建立后，先测试一下能否正常打开纸飞机的网页版（web.telegram.org）。如果网页版能正常加载，说明网络环境基本就绪，可以进入注册环节。
 
-## 手机号选择：这一步直接决定注册成功率
+![纸飞机国内注册教程：从网络环境到验证码接收的完整流程 · 要点速览](/assets/images/zhifeiji-guonei-zhuce-points.webp)
+
+手机号选择：这一步直接决定注册成功率
 
 纸飞机注册必须使用手机号，这是整个流程中最关键的一步。号码选择不对，后面全部白搭。
 

@@ -10,9 +10,12 @@ tags:
 description: 注册 Telegram 收不到验证码的原因、接码流程、号码被占用与验证码过期的处理办法，按顺序排查即可。
 source_url: https://tgzhanghao.github.io/articles/telegram-jieda-yanzhengma/
 sitemap: false
+image: /assets/images/telegram-jieda-yanzhengma-cover.webp
 ---
 
 注册Telegram的时候输入了手机号，却迟迟收不到短信验证码，这是很多新用户遇到的第一个卡点。有时候等了五分钟、十分钟，短信就是不来；有时候刚收到验证码，输入的时候又提示过期了。下面把整个注册接码流程、常见收不到验证码的原因、以及对应的解决办法说清楚。
+
+![Telegram注册时接码收不到怎么办？常见原因和解决办法 · 封面图](/assets/images/telegram-jieda-yanzhengma-cover.webp)
 
 ## Telegram注册接码的完整流程
 
@@ -22,7 +25,9 @@ Telegram的注册流程本身不复杂，但每一步都可能出问题。正常
 
 大多数情况下，第3步是最容易卡住的环节。短信验证码通常在你输入手机号后30秒到2分钟内送达，但不同运营商、不同地区的延迟差异很大。
 
-## 验证码收不到的常见原因
+![Telegram注册时接码收不到怎么办？常见原因和解决办法 · 要点速览](/assets/images/telegram-jieda-yanzhengma-points.webp)
+
+验证码收不到的常见原因
 
 ### 手机信号或运营商问题
 

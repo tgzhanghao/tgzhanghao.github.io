@@ -10,9 +10,12 @@ tags:
 description: 桌面端扫码登录 Telegram 的前提条件、具体步骤，以及二维码一直转圈、提示失效时的处理方法。
 source_url: https://tgzhanghao.github.io/articles/telegram-saoma-denglu/
 sitemap: false
+image: /assets/images/telegram-saoma-denglu-cover.webp
 ---
 
 打开Telegram桌面端，看到「扫描二维码登录」的提示，却不知道从哪里找二维码？或者扫了码之后一直转圈，账号始终登不上？这些问题在实际使用中并不少见。Telegram的扫码登录功能让多设备同步变得简单，但很多人第一次操作时还是会卡住。
+
+![Telegram扫码登录怎么用？手机和电脑登录方法详解 · 封面图](/assets/images/telegram-saoma-denglu-cover.webp)
 
 ## 扫码登录的前提条件
 
@@ -22,7 +25,9 @@ sitemap: false
 
 还有一个容易被忽视的条件：手机和电脑需要连接互联网。扫码登录过程需要手机和电脑之间进行数据交换，任何一端网络不稳定都可能导致登录失败或超时。
 
-## 手机端准备扫码的步骤
+![Telegram扫码登录怎么用？手机和电脑登录方法详解 · 要点速览](/assets/images/telegram-saoma-denglu-points.webp)
+
+手机端准备扫码的步骤
 
 在电脑上打开Telegram桌面端后，屏幕上会显示一个二维码。这时候需要回到手机上操作。
 

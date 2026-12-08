@@ -11,9 +11,12 @@ tags:
 description: 账号被限制发消息、加不了群、提示号码被封，三种情况的处理路径完全不同。这篇讲清怎么用 SpamBot 查状态、申诉怎么写、多久有结果、什么情况根本申诉不了。
 source_url: https://tgzhanghao.github.io/articles/telegram-zhanghao-feng-shensu/
 sitemap: false
+image: /assets/images/telegram-zhanghao-feng-shensu-cover.webp
 ---
 
 账号突然发不出消息、加群提示失败、给别人发私信没反应，很多人第一反应是「号被封了」。实际情况分好几种，处理方式差别很大，先确认是哪一种，再决定要不要申诉。
+
+![Telegram 账号被封怎么申诉？SpamBot 查询与解封的全流程 · 封面图](/assets/images/telegram-zhanghao-feng-shensu-cover.webp)
 
 ## 先判断是哪一种限制
 
@@ -27,7 +30,9 @@ sitemap: false
 
 多数人遇到的是第二种，也就是 SpamBot 限制。这种是可以申诉的。
 
-## 用 SpamBot 查状态
+![Telegram 账号被封怎么申诉？SpamBot 查询与解封的全流程 · 要点速览](/assets/images/telegram-zhanghao-feng-shensu-points.webp)
+
+用 SpamBot 查状态
 
 SpamBot 是 Telegram 官方的反垃圾机器人，账号限制状态由它管理。
 

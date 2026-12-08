@@ -10,11 +10,14 @@ tags:
 description: Telegram 不能解绑手机号，但可以隐藏号码。隐私设置里谁能看到、怎么改、改完要注意什么，一次说明白。
 source_url: https://tgzhanghao.github.io/articles/telegram-yincang-shoujihao/
 sitemap: false
+image: /assets/images/telegram-yincang-shoujihao-cover.webp
 ---
 
 很多人使用Telegram时都有一个顾虑：别人能看到我的手机号。于是就开始搜索「telegram关闭手机号」，想知道能不能彻底不绑定手机号，或者至少让别人看不到。
 
 先说结论：Telegram无法完全解除手机号绑定，因为手机号是账号注册和登录的核心凭证。但你可以隐藏手机号，控制谁能看到你的号码，甚至做到对所有人不可见。下面把具体的操作方法和需要注意的地方说清楚。
+
+![Telegram能不能关闭手机号？隐私设置与隐藏手机号操作说明 · 封面图](/assets/images/telegram-yincang-shoujihao-cover.webp)
 
 ## Telegram的手机号机制是怎么回事
 
@@ -24,7 +27,9 @@ Telegram的账号体系建立在手机号基础上。注册时必须填写手机
 
 所以真正需要处理的是：手机号能不能不绑定？不能。手机号能不能隐藏？可以。
 
-## 隐藏手机号的具体操作
+![Telegram能不能关闭手机号？隐私设置与隐藏手机号操作说明 · 要点速览](/assets/images/telegram-yincang-shoujihao-points.webp)
+
+隐藏手机号的具体操作
 
 打开Telegram后，进入设置页面，找到「隐私与安全」选项。不同版本的界面可能略有差异，但核心路径一致。
 

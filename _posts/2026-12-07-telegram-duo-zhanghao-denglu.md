@@ -11,11 +11,14 @@ tags:
 description: Telegram 本身支持多设备同时在线，也支持在一个客户端里添加多个账号。这篇讲清官方方案怎么用、桌面端怎么多开、网页版怎么并行，以及第三方多开工具的风险在哪。
 source_url: https://tgzhanghao.github.io/articles/telegram-duo-zhanghao-denglu/
 sitemap: false
+image: /assets/images/telegram-duo-zhanghao-denglu-cover.webp
 ---
 
 做跨境业务、社群运营或者需要区分工作和生活的人，手上往往不止一个 Telegram 账号。切来切去很麻烦，能不能同时在线，是问得最多的一个问题。
 
 答案是能，而且官方就支持。问题在于很多人用的是第三方多开工具，把本来简单的事搞复杂了，还带来封号风险。
+
+![Telegram 多账号怎么同时登录？手机、电脑、网页版的多开方案 · 封面图](/assets/images/telegram-duo-zhanghao-denglu-cover.webp)
 
 ## 官方支持的多设备同时在线
 
@@ -29,7 +32,9 @@ Telegram 的多设备逻辑和其他聊天软件不太一样。它允许同一�
 
 建议每个月看一次这个列表。买来的账号尤其要看，有些号在流转过程中被登录过，设备列表里会留记录。
 
-## 一个客户端里加多个账号
+![Telegram 多账号怎么同时登录？手机、电脑、网页版的多开方案 · 要点速览](/assets/images/telegram-duo-zhanghao-denglu-points.webp)
+
+一个客户端里加多个账号
 
 这是最省事的官方方案，不用装任何额外工具。
 

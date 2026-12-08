@@ -10,11 +10,14 @@ tags:
 description: 成品号买回来能不能用、绑定信息怎么查、2FA 与恢复码怎么交接，购买 Telegram 成品号前的 5 个关键检查点。
 source_url: https://tgzhanghao.github.io/articles/telegram-chengpin-hao/
 sitemap: false
+image: /assets/images/telegram-chengpin-hao-cover.webp
 ---
 
 买一个现成的Telegram账号，听起来比注册新号省事得多。但实际操作中，很多人买回来才发现账号有问题——绑定信息没改、无法二次验证、甚至几天后被收回。这些问题大多可以在购买前就避免，前提是你知道该问什么、该查什么。
 
 这篇文章不推荐任何渠道，也不涉及具体交易流程。它做的事情很单纯：把购买Telegram成品号时真正需要关注的环节讲清楚，帮你判断一个账号能不能用、值不值得买。
+
+![Telegram购买成品号之前必须搞清楚这5件事 · 封面图](/assets/images/telegram-chengpin-hao-cover.webp)
 
 ## 成品号到底指什么
 
@@ -28,7 +31,9 @@ Telegram成品号，指的是已经注册完成、可以正常登录使用的账
 
 但这里有一个关键前提：成品号的所有权是模糊的。你买到的账号，原始注册者可能还持有手机号控制权，这意味着账号随时可能被找回。这一点在后续的安全设置部分会详细展开。
 
-## 买之前先问清楚这些基础信息
+![Telegram购买成品号之前必须搞清楚这5件事 · 要点速览](/assets/images/telegram-chengpin-hao-points.webp)
+
+买之前先问清楚这些基础信息
 
 很多人下单前只问「多少钱」，然后就忽略了其他所有问题。一个Telegram成品号是否可用，取决于以下几个核心维度：
 

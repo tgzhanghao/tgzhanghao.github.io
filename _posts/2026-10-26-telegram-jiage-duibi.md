@@ -10,11 +10,14 @@ tags:
 description: Premium 订阅和买号是两笔不同的支出。把会员、账号、接码的成本拆开算，按用途选择更划算的方案。
 source_url: https://tgzhanghao.github.io/articles/telegram-jiage-duibi/
 sitemap: false
+image: /assets/images/telegram-jiage-duibi-cover.webp
 ---
 
 做telegram价格对比这件事，很多人一开始只是想搞清楚「到底要花多少钱」，但真正开始比较之后会发现，价格背后藏着不少细节。同样是付费，有人买了Premium会员发现功能用不上，有人买了高价账号结果发现账号状态有问题。价格差异不只是数字上的区别，还涉及到使用场景、账号安全、长期成本这些因素。
 
 这篇文章把Telegram相关的价格信息拆开来讲，包括Premium会员的订阅方案、不同地区的定价差异、账号购买的价格区间，以及选择付费方案之前应该考虑的几个关键问题。
+
+![Telegram价格对比：Premium会员和账号购买哪个更划算 · 封面图](/assets/images/telegram-jiage-duibi-cover.webp)
 
 ## Telegram Premium会员的订阅方案
 
@@ -36,7 +39,9 @@ Telegram Premium是官方推出的付费会员，和免费版最大的区别在�
 
 对于大多数用户来说，如果确定长期使用，年度订阅是更经济的选择。但如果只是短期使用或者不确定是否需要，月度订阅更灵活。
 
-## 不同地区Telegram价格差异有多大
+![Telegram价格对比：Premium会员和账号购买哪个更划算 · 要点速览](/assets/images/telegram-jiage-duibi-points.webp)
+
+不同地区Telegram价格差异有多大
 
 这是做telegram价格对比时最容易被忽略但影响最大的因素。下面列举几个典型地区的Premium会员价格参考（以美元计）：
 

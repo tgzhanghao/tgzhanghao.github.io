@@ -10,11 +10,14 @@ tags:
 description: 从账号类型、绑定状态、来源合法到交易风险，把购买现成 tg 账号前需要确认的细节讲清楚，少花冤枉钱。
 source_url: https://tgzhanghao.github.io/articles/tg-zhanghao-goumai/
 sitemap: false
+image: /assets/images/tg-zhanghao-goumai-cover.webp
 ---
 
 有些人在做跨境业务、社群运营或者海外拓客时，会发现自己需要多个Telegram账号。自己注册当然可以，但手机号资源有限、验证流程繁琐，而且新注册的账号在权重和信任度上往往不如已经使用一段时间的账号。这就催生了一个需求——直接购买现成的tg账号。
 
 但tg账号购买这件事，水并不像看起来那么浅。买错类型、买到问题号、甚至交易过程中被坑，都是真实存在的情况。下面把购买前后需要关注的核心问题梳理清楚。
+
+![tg账号购买之前，这些细节你最好先搞清楚 · 封面图](/assets/images/tg-zhanghao-goumai-cover.webp)
 
 ## 为什么有人选择购买而不是自己注册
 
@@ -26,7 +29,9 @@ sitemap: false
 
 还有一种情况是时效性需求。有些业务需要账号立刻投入使用，注册、养号、等待权重积累这个过程太慢，直接购买一个已经有一定使用历史的账号反而更高效。
 
-## 常见的tg账号类型有哪些
+![tg账号购买之前，这些细节你最好先搞清楚 · 要点速览](/assets/images/tg-zhanghao-goumai-points.webp)
+
+常见的tg账号类型有哪些
 
 市面上的tg账号大致可以分为几种类型，不同类型的用途、价格和安全风险差别很大。
 

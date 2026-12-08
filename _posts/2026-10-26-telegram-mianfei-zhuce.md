@@ -10,9 +10,12 @@ tags:
 description: 不花钱注册 Telegram 的完整步骤：手机号准备、验证码接收、语言设置，以及注册后应当马上做的安全项。
 source_url: https://tgzhanghao.github.io/articles/telegram-mianfei-zhuce/
 sitemap: false
+image: /assets/images/telegram-mianfei-zhuce-cover.webp
 ---
 
 打开Telegram，输入手机号，等待验证码——这是大多数人注册Telegram时的标准流程。但实际操作中，不少人卡在验证码收不到、手机号格式不对、或者注册页面显示异常这些环节。下面把整个过程拆开讲清楚，包括需要准备什么、每一步怎么做、遇到常见问题怎么解决。
+
+![Telegram免费注册：从零开始完成注册的全流程 · 封面图](/assets/images/telegram-mianfei-zhuce-cover.webp)
 
 ## 注册Telegram之前需要准备什么
 
@@ -29,7 +32,9 @@ Telegram的注册方式很直接，核心要求只有一个：**一个能接收�
 - 下载了Telegram客户端，或者通过网页版访问
 - 设备存储空间足够（Telegram安装包不大，但后续使用会占用空间）
 
-## Telegram免费注册的具体步骤
+![Telegram免费注册：从零开始完成注册的全流程 · 要点速览](/assets/images/telegram-mianfei-zhuce-points.webp)
+
+Telegram免费注册的具体步骤
 
 ### 第一步：打开Telegram并点击注册
 

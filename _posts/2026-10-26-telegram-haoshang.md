@@ -10,11 +10,14 @@ tags:
 description: 号商市场怎么分辨靠谱与否：账号来源、验号流程、售后范围，以及常见推销话术里的风险点。
 source_url: https://tgzhanghao.github.io/articles/telegram-haoshang/
 sitemap: false
+image: /assets/images/telegram-haoshang-cover.webp
 ---
 
 如果你正在搜「telegram号商」，大概率是遇到了几个情况：自己的手机号注册不了Telegram，或者需要一个全新的独立账号，又或者需要老号来发营销内容。不管原因是什么，找号商买号确实是目前比较常见的解决方式。但号商市场鱼龙混杂，选错了不仅钱打水漂，还可能连账号都拿不到。
 
 这篇文章不讲空话，直接说买号这件事里哪些信息是真正有用的。
+
+![Telegram号商怎么选？买号前必须搞清楚这些事 · 封面图](/assets/images/telegram-haoshang-cover.webp)
 
 ## Telegram号商到底在卖什么
 
@@ -30,7 +33,9 @@ sitemap: false
 
 不同需求对应不同类型的账号，买之前先想清楚自己要什么，不要看到便宜就下手。
 
-## 怎么判断一个号商靠不靠谱
+![Telegram号商怎么选？买号前必须搞清楚这些事 · 要点速览](/assets/images/telegram-haoshang-points.webp)
+
+怎么判断一个号商靠不靠谱
 
 这是最核心的问题。号商市场没有统一的监管，全靠买家自己判断。
 

@@ -10,9 +10,12 @@ tags:
 description: 国内手机号收不到 Telegram 验证码的常见原因：国际短信通道、号段限制、频率触发，以及可替代的接收方式。
 source_url: https://tgzhanghao.github.io/articles/telegram-shoubudao-yanzhengma/
 sitemap: false
+image: /assets/images/telegram-shoubudao-yanzhengma-cover.webp
 ---
 
 用国内手机号注册或登录Telegram，输入号码后一直等不到验证码短信，这是不少国内用户遇到的第一个坎。有时候等十分钟、二十分钟都没反应，有时候干脆提示「验证码已过期」。这个问题并不是你一个人遇到，国内网络环境和国际短信通道之间的天然隔阂，让验证码送达变得不太可靠。
+
+![飞机国内收不到验证码怎么办？常见原因和解决方法 · 封面图](/assets/images/telegram-shoubudao-yanzhengma-cover.webp)
 
 ## 为什么国内手机号收不到Telegram验证码
 
@@ -28,7 +31,9 @@ sitemap: false
 
 **手机终端设置。** 短信拦截软件、运营商自带的骚扰拦截功能、或者手机系统层面的短信过滤，都可能把验证码短信归入垃圾短信或直接屏蔽。
 
-## 先排除这几个基础问题
+![飞机国内收不到验证码怎么办？常见原因和解决方法 · 要点速览](/assets/images/telegram-shoubudao-yanzhengma-points.webp)
+
+先排除这几个基础问题
 
 在尝试任何解决办法之前，先把这些基础项检查一遍：
 

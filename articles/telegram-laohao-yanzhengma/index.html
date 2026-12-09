@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#1a2744">
+<title>Telegram 老号收不到验证码？四种原因和对应处理 - TG账号批发网</title>
+<meta name="description" content="老号收不到码多半不是 Telegram 的问题，而是号码本身的状态问题。接码链接过期、号码被回收、通道拥堵、两步验证，四种原因对应四种处理，按顺序排查基本都能定位。">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="author" content="tgzhanghao.github.io">
+<link rel="canonical" href="https://tgzhanghao.github.io/articles/telegram-laohao-yanzhengma/">
+<link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/images/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="TG账号批发网">
+<meta property="og:title" content="Telegram 老号收不到验证码？四种原因和对应处理">
+<meta property="og:description" content="老号收不到码多半不是 Telegram 的问题，而是号码本身的状态问题。接码链接过期、号码被回收、通道拥堵、两步验证，四种原因对应四种处理，按顺序排查基本都能定位。">
+<meta property="og:url" content="https://tgzhanghao.github.io/articles/telegram-laohao-yanzhengma/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{
+  "@context":"https://schema.org",
+  "@graph":[
+    {"@type":"Article","headline":"Telegram 老号收不到验证码？四种原因和对应处理","description":"老号收不到码多半不是 Telegram 的问题，而是号码本身的状态问题。接码链接过期、号码被回收、通道拥堵、两步验证，四种原因对应四种处理，按顺序排查基本都能定位。","datePublished":"2026-12-09","dateModified":"2026-12-09","inLanguage":"zh-CN","mainEntityOfPage":{"@type":"WebPage","@id":"https://tgzhanghao.github.io/articles/telegram-laohao-yanzhengma/"},"author":{"@type":"Organization","name":"TG账号批发网"},"publisher":{"@type":"Organization","name":"TG账号批发网","url":"https://tgzhanghao.github.io/"}},
+    {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://tgzhanghao.github.io/"},{"@type":"ListItem","position":2,"name":"账号教程","item":"https://tgzhanghao.github.io/articles/"},{"@type":"ListItem","position":3,"name":"Telegram 老号收不到验证码？四种原因和对应处理","item":"https://tgzhanghao.github.io/articles/telegram-laohao-yanzhengma/"}]}
+  ]
+}</script>
+<style>
+:root{--bg:#1a2744;--bg-deep:#141d33;--bg-card:#223156;--bg-elev:#2a3d68;--line:rgba(255,255,255,.08);--line-strong:rgba(255,255,255,.16);--text:#f4f7ff;--text-soft:#b8c4dd;--muted:#7e8ba7;--brand:#ff8a4c;--brand-2:#e85d2f;--radius:16px;--shadow:0 20px 50px -28px rgba(0,0,0,.8)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.85;-webkit-font-smoothing:antialiased;overflow-x:hidden;position:relative;padding-bottom:0}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 15% 8%,rgba(255,138,76,.16),transparent 45%),radial-gradient(circle at 88% 85%,rgba(61,220,151,.09),transparent 50%);pointer-events:none}
+a{text-decoration:none;color:inherit}
+img,svg{display:block;max-width:100%}
+.wrap{width:min(1120px,92%);margin:0 auto}
+header{position:sticky;top:0;z-index:60;background:rgba(20,29,51,.9);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;height:70px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo .mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;box-shadow:0 8px 20px -8px rgba(255,138,76,.8)}
+.logo .mark svg{width:22px;height:22px;fill:#fff}
+.logo .txt{display:flex;flex-direction:column;line-height:1.2}
+.logo .txt b{font-size:16px}
+.logo .txt span{font-size:10px;color:var(--muted);letter-spacing:.12em}
+.nav-links{display:flex;gap:26px;font-size:15px;color:var(--text-soft)}
+.nav-links a:hover{color:var(--brand)}
+.nav-right{display:flex;align-items:center;gap:12px}
+.btn-top{display:inline-flex;align-items:center;justify-content:center;height:40px;padding:0 20px;border-radius:999px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:700;font-size:14px;white-space:nowrap;box-shadow:0 12px 26px -14px rgba(255,138,76,.8)}
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;z-index:99;background:transparent}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--brand),var(--brand-2))}
+main{padding:34px 0 10px}
+.crumb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--muted);font-size:13px;margin-bottom:20px}
+.crumb a:hover{color:var(--brand)}
+.crumb span{opacity:.5}
+article.post{max-width:800px;margin:0 auto;background:linear-gradient(180deg,var(--bg-card),var(--bg-deep));border:1px solid var(--line);border-radius:22px;padding:38px 40px 34px;box-shadow:var(--shadow)}
+.post-head .cat{display:inline-flex;align-items:center;height:26px;padding:0 12px;border-radius:999px;background:rgba(255,138,76,.14);border:1px solid rgba(255,138,76,.3);color:var(--brand);font-size:12px;font-weight:700}
+.post-head h1{font-size:32px;line-height:1.35;margin:16px 0 14px;letter-spacing:-.01em}
+.post-meta{display:flex;flex-wrap:wrap;gap:14px;color:var(--muted);font-size:13px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.post-body{padding-top:24px;font-size:16.5px;color:var(--text-soft)}
+.post-body p{margin:0 0 18px}
+.post-body figure{margin:26px 0 22px}
+.post-body figure img{width:100%;height:auto;border-radius:12px;display:block;box-shadow:0 6px 22px rgba(15,40,70,.10)}
+.post-body figure figcaption{font-size:13px;color:#8fa3b8;text-align:center;margin-top:9px;line-height:1.6}
+
+.post-body h2{font-size:22px;color:var(--text);margin:34px 0 14px;padding-left:13px;border-left:4px solid var(--brand);line-height:1.4}
+.post-body h3{font-size:18px;color:var(--text);margin:26px 0 10px}
+.post-body strong{color:var(--brand-3);font-weight:700}
+.post-body ul,.post-body ol{margin:0 0 18px;padding-left:22px}
+.post-body li{margin:6px 0}
+.post-body hr{border:0;height:1px;background:var(--line-strong);margin:30px 0}
+.post-body a{color:var(--brand);border-bottom:1px solid rgba(255,138,76,.4)}
+.post-body table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;display:block;overflow-x:auto}
+.post-body th,.post-body td{border:1px solid var(--line-strong);padding:10px 12px;text-align:left;white-space:nowrap}
+.post-body th{background:var(--bg-elev);color:var(--text)}
+.post-cta{margin-top:34px;padding:26px 26px 24px;border-radius:18px;background:linear-gradient(135deg,rgba(255,138,76,.16),rgba(232,93,47,.08));border:1px solid rgba(255,138,76,.32);text-align:center}
+.post-cta h3{font-size:19px;margin-bottom:8px}
+.post-cta p{color:var(--text-soft);font-size:14.5px;margin-bottom:16px}
+.post-cta .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 26px;border-radius:999px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:700;box-shadow:0 14px 30px -16px rgba(255,138,76,.9)}
+.related{max-width:800px;margin:34px auto 0}
+.related h2{font-size:18px;margin-bottom:16px;color:var(--text)}
+.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rel-card{padding:18px;border-radius:14px;background:var(--bg-card);border:1px solid var(--line);transition:.18s}
+.rel-card:hover{border-color:rgba(255,138,76,.45);transform:translateY(-2px)}
+.rel-card .tag{font-size:11px;color:var(--brand);font-weight:700}
+.rel-card b{display:block;font-size:14.5px;line-height:1.5;margin:6px 0}
+.rel-card p{font-size:12.5px;color:var(--muted);line-height:1.6}
+footer{border-top:1px solid var(--line);margin-top:50px;padding:26px 0;color:var(--muted);font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+footer a:hover{color:var(--brand)}
+.mobile-buy{display:none}
+@media(max-width:820px){
+  .nav-links{display:none}
+  .logo .txt span{display:none}
+  article.post{padding:26px 20px;border-radius:18px}
+  .post-head h1{font-size:24px}
+  .post-body{font-size:16px}
+  .post-body h2{font-size:20px}
+  .related-grid{grid-template-columns:1fr}
+  main{padding-top:22px}
+  body{padding-bottom:66px}
+  .mobile-buy{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:80;background:rgba(20,29,51,.96);border-top:1px solid var(--line-strong);padding:10px 14px;gap:10px;align-items:center;backdrop-filter:blur(16px)}
+  .mobile-buy .price{font-size:12px;color:var(--muted);line-height:1.4}
+  .mobile-buy .price b{display:block;color:var(--brand);font-size:16px}
+  .mobile-buy a{flex:1;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+}
+</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i id="bar"></i></div>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/" aria-label="TG账号批发网">
+  <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21.9 4.1c-.3-1-1.2-1.3-2.1-1L2.7 10c-1.1.4-1.1 1.1-.2 1.4l4.4 1.4 1.7 5.4c.2.6.4.7 1 .7.5 0 .7-.2 1-.5l2.2-2.1 4.5 3.3c.8.5 1.4.2 1.6-.8l2.9-13.6c.3-1.2-.2-1.8-.9-2.1z"/></svg></span>
+  <span class="txt"><b>TG账号批发网</b><span>TGZHANGHAO.GITHUB.IO</span></span>
+</a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/#products">TG账号购买</a>
+      <a href="/articles/">账号教程</a>
+      <a href="/#faq">常见问题</a>
+    </nav>
+    <div class="nav-right"><a class="btn-top" href="https://shop.xinkonyun.cc/" target="_blank" rel="nofollow sponsored noopener noreferrer">立即购买</a></div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <nav class="crumb" aria-label="面包屑">
+      <a href="/">首页</a><span>/</span><a href="/articles/">账号教程</a><span>/</span><em style="font-style:normal;color:var(--text-soft)">常见问题</em>
+    </nav>
+
+    <article class="post">
+      <div class="post-head">
+        <span class="cat">常见问题</span>
+        <h1>Telegram 老号收不到验证码？四种原因和对应处理</h1>
+        <div class="post-meta">
+          <span>更新于 2026-12-09</span>
+          <span>约 7 分钟阅读</span>
+          <span>TG账号批发网</span>
+        </div>
+      </div>
+      <div class="post-body">
+<p>老号收不到验证码，绝大多数情况不是 Telegram 的问题，而是号码本身的状态问题。接码链接过期、号码被回收、账号设置了独立密码、短信通道拥堵——四种原因对应四种处理办法，按顺序排查基本都能定位。</p>
+<p>搜 <strong>telegram 老号收不到验证码</strong> 的人，多半是在登录一个买来的或用了很久的老号。这篇不绕弯子，把四种情况和对应动作一次讲清。</p>
+<figure><img src="/assets/images/telegram-laohao-yanzhengma-cover.webp" alt="Telegram 老号收不到验证码？四种原因和对应处理 · 封面图" loading="lazy"><figcaption>Telegram 老号收不到验证码？四种原因和对应处理 · 封面图</figcaption></figure>
+<h2>先分清是哪种验证码</h2>
+<p>这一步做错，后面全是白排查。Telegram 登录时可能会要两种东西：</p>
+<ul>
+<li><strong>登录验证码</strong> —— 发到账号绑定手机号上的数字码</li>
+<li><strong>两步验证密码</strong> —— 你自己设置的那个独立密码</li>
+</ul>
+<p>两者提示很像，但性质完全不同。要的是登录验证码时，手机号状态决定成败；要的是两步验证密码时，手机号收不收得到都无所谓。</p>
+<p>判断方法：看登录界面的具体提示文案。出现「Enter the code we sent to your phone」或者提示里带手机号片段，是登录验证码；出现「Two-Step Verification」并让你输一串自己设过的密码，那是两步验证。</p>
+<p>很多人卡在这里，是因为老号登录时默认直接弹两步验证，而买号方设了密码却没交接。这个情况下你应该找卖家要密码，而不是等短信。</p>
+<figure><img src="/assets/images/telegram-laohao-yanzhengma-points.webp" alt="四种原因" loading="lazy"><figcaption>四种原因</figcaption></figure>
+<h2>原因一：接码链接过期</h2>
+<p>老号如果是接码号（商品里常标 TGAPI / TG API），拿到的不是一个已登录的成品号，而是「手机号 + 接码链接」。链接本身有有效期，常见标注是 180 天，过期后链接打不开，验证码也就取不到。</p>
+<p>判断方法：直接打开接码链接，看是不是能正常显示号码和短信列表。</p>
+<ul>
+<li>链接能打开，但没有新短信 → 继续往下看</li>
+<li>链接直接报错或显示已过期 → 号还在，但取码渠道已经关闭，得找卖家补发</li>
+</ul>
+<p>这种情况在 <a href="/articles/telegram-jieda-yanzhengma/">接码号是什么，Telegram 接码号怎么用</a> 里有更细的流程说明，特别是接码链接的保质期和首次登录质保。</p>
+<h2>原因二：号码已被回收或停机</h2>
+<p>这是最麻烦的一种。接码平台上的号码如果长期不用，运营商可能把号回收，或者平台把它分配给了别人。这时链接里还看得到号码，但短信要么不来，要么来的是别人的。</p>
+<p>判断方法：用这个号码去注册一个不重要的第三方服务，或者直接打这个号码看是否为空号提示。如果确认是空号，那 Telegram 这边再等也没用。</p>
+<p>处理动作：找卖家换号或补发。这里有个前提要提前问清楚——售后是否覆盖「号码失效」。这属于前面提到的验号环节该确认的事，买号时问一句，比出问题时扯皮强。</p>
+<h2>原因三：短信通道拥堵</h2>
+<p>号码状态正常，链接也打得开，只是短信迟迟不来。这种情况更多出现在国内的 +86 号段。</p>
+<p>Telegram 的验证码短信走的是国际通道，国内运营商到国际短信网关这一段会有波动，尤其是同一时段大量注册的时候。</p>
+<p>处理动作，按顺序试：</p>
+<ol>
+<li>等满 5 分钟再看，不要反复点重发。频繁重发会让系统判定为异常，反而延长冷却。</li>
+<li>检查手机是否开启了国际漫游和境外电话接收。有些运营商默认拦截境外陌生号码。</li>
+<li>换一个接收方式。国内号实在收不到的，办法在 <a href="/articles/telegram-shoubudao-yanzhengma/">飞机国内收不到验证码怎么办</a> 里列了替代路径。</li>
+<li>实在等不到，走官方支持的邮箱验证通道（前提是该号此前绑过邮箱）。</li>
+</ol>
+<h2>原因四：账号已设置两步验证</h2>
+<p>前面提过，这里单独强调，因为它最容易被误判成「收不到验证码」。</p>
+<p>表现：输入手机号和短信码之后，界面继续要求输入一串密码。有的老号还会直接跳过短信环节，先问密码。</p>
+<p>这时候发短信是没用的——你要的是两步验证密码，它不在短信里。处理方式只有一个：找持有这个密码的人要。买号场景下，问卖家「两步验证密码和恢复邮箱是什么」；自用账号场景下，走官方密码找回流程。</p>
+<p>拿到密码登录成功后，第一件事就是把它改成自己的，并绑定自己的邮箱。改完这个号才算真正到手。</p>
+<h2>一张排查顺序表</h2>
+<table>
+<thead>
+<tr>
+<th>现象</th>
+<th>判断</th>
+<th>处理动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>弹的是「Two-Step Verification」</td>
+<td>要的是两步验证密码</td>
+<td>找卖家要密码或走官方找回</td>
+</tr>
+<tr>
+<td>接码链接打不开</td>
+<td>链接过期</td>
+<td>联系卖家补发链接或换号</td>
+</tr>
+<tr>
+<td>链接正常但没有新短信</td>
+<td>号码被回收或停机</td>
+<td>确认是否空号，走换号售后</td>
+</tr>
+<tr>
+<td>链接正常、号码正常、短信迟迟不来</td>
+<td>国际通道拥堵</td>
+<td>等 5 分钟、查漫游、改用其他接收方式</td>
+</tr>
+<tr>
+<td>提示号码已被注册</td>
+<td>该号已注册过</td>
+<td>用正确验证码登录，或用找回流程</td>
+</tr>
+</tbody>
+</table>
+<figure><img src="/assets/images/telegram-laohao-yanzhengma-table.webp" alt="按这个顺序查，基本能定位" loading="lazy"><figcaption>按这个顺序查，基本能定位</figcaption></figure>
+<h2>顺带说一个容易被忽略的坑</h2>
+<p>有些老号买回来时，两步验证的恢复邮箱还绑在卖家那边。卖家保留这个邮箱，等于保留了一条重新拿回账号的路。</p>
+<p>所以在处理验证码问题的同时，把这件事一起办了：登录后立刻改密码、换绑定邮箱、踢掉陌生设备。站内的 <a href="/articles/telegram-yincang-shoujihao/">Telegram 隐私设置与手机号隐藏</a> 和 <a href="/articles/">完整的账号选购指南</a> 里都有具体步骤。</p>
+<h2>四种原因的具体判断方法</h2>
+<p><strong>原因一：接码链接过期。</strong> 这是买来的老号最常见的问题。判断方法很直接：打开卖家给的接码链接，看页面是正常显示还是提示失效。如果是接码号类型，链接通常有明确的有效期（常见的说法是 180 天），过期后需要卖家重新提供。</p>
+<p><strong>原因二：号码已被回收。</strong> 虚拟号段的号码会被运营商回收再分配。判断方法是拿这个号码去注册一个不重要的第三方服务——如果提示「该号码已被使用」且你从没注册过，说明号码已经流转到别人手里。这种情况下原账号基本找不回来，只能找卖家售后。</p>
+<p><strong>原因三：账号设置了两步验证但密码不在你手上。</strong> 表现是输入号码后能收到验证码，进去后要求输入两步验证密码。如果你没有这个密码，等于卡在最后一关。解决办法是用绑定的恢复邮箱重置，或者联系卖家要密码。</p>
+<p><strong>原因四：短信通道拥堵或被拦截。</strong> 这种情况自己注册的号更常见。判断方法是换一个时间再试，或者换一台手机、换一张卡试。国内号段收国际短信有时会被运营商侧拦截，这种情况下验证码根本到不了手机。</p>
+<h2>老号登录的三个额外检查项</h2>
+<p>老号跟新号不同，登录前值得多确认几件事：</p>
+<p><strong>检查一：这个号有没有绑定过其他设备。</strong> 登录后进「设备」页面，看活跃会话里有几台设备。如果有多台陌生设备，说明这个号还有别人在用，先全部终止再改密码。</p>
+<p><strong>检查二：有没有开启云密码（Cloud Password）。</strong> 云密码就是两步验证。如果开了但密码不在你手上，必须先用邮箱重置。</p>
+<p><strong>检查三：绑定的手机号是不是你要登录的那个。</strong> 有些老号在流通过程中被换过绑定手机号，卖家给你的号码可能不是当前绑定的号码。登录前跟卖家确认清楚。</p>
+<p>这三项在登录前问清楚，比登录后卡住再折腾效率高得多。</p>
+<h2>老号收不到验证码之后的补救顺序</h2>
+<p>按这个顺序走，不要跳步：</p>
+<ol>
+<li>确认接码链接是否有效</li>
+<li>确认号码是否被回收（用第三方服务测）</li>
+<li>换时间段重试，间隔至少 5 分钟</li>
+<li>换网络环境试（WiFi 换移动数据）</li>
+<li>联系卖家要新的接码方式或换号</li>
+<li>以上都失败，走售后条款</li>
+</ol>
+<p>前三步是自己能做的，第 5 步开始就要卖家参与。所以买号时留存完整的聊天记录很重要——售后处理的依据就是这些记录。</p>
+<figure><img src="/assets/images/telegram-laohao-yanzhengma-steps.webp" alt="收不到码之后的补救动作" loading="lazy"><figcaption>收不到码之后的补救动作</figcaption></figure>
+<h2>常见问题</h2>
+<p><strong>Q：等多久算不正常？</strong></p>
+<p>超过 10 分钟还没收到，基本可以排除单纯拥堵，按上面四种原因逐项排查。</p>
+<p><strong>Q：反复点重发会不会加快？</strong></p>
+<p>不会，反而可能触发频率限制，让冷却时间变长。</p>
+<p><strong>Q：老号和新号在验证码这件事上有区别吗？</strong></p>
+<p>有。老号更可能已经设了两步验证、更可能绑定过恢复邮箱，所以更容易卡在密码环节而不是短信环节。新号走的是纯手机号验证，流程反而更短。</p>
+<p><strong>Q：实在收不到验证码，只能换号吗？</strong></p>
+<p>不一定。先确认是不是两步验证造成的——如果是，找密码比换号有效得多。</p>
+<h2>写在最后</h2>
+<p>telegram 老号收不到验证码这件事，按「先分清验证码类型 → 再查接码链接 → 再看号码状态 → 最后才怀疑通道」这个顺序走一遍，问题基本会浮出来。</p>
+<p>最常见的情况其实只有两种：接码链接过期，和账号设了两步验证。这两种都不需要等，把对应的密码或链接拿到手就能解决。</p>
+<p>想系统了解登录流程，可以从 <a href="/articles/telegram-saoma-denglu/">Telegram 扫码登录怎么用</a> 和 <a href="/articles/">账号选购指南合集</a> 读起。</p>
+      </div>
+    </article>
+
+    <section class="related">
+      <h2>相关阅读</h2>
+      <div class="related-grid">
+<a class="rel-card" href="/articles/telegram-shoubudao-yanzhengma/">
+  <span class="tag">问题排查</span>
+  <b>飞机国内收不到验证码怎么办？常见原因和解决方法</b>
+  <p>国内手机号收不到 Telegram 验证码的常见原因：国际短信通道、号段限制、频率触发，以及可替代的接收方式。</p>
+</a>
+<a class="rel-card" href="/articles/telegram-jieda-yanzhengma/">
+  <span class="tag">注册教程</span>
+  <b>Telegram注册时接码收不到怎么办？常见原因和解决办法</b>
+  <p>注册 Telegram 收不到验证码的原因、接码流程、号码被占用与验证码过期的处理办法，按顺序排查即可。</p>
+</a>
+<a class="rel-card" href="/articles/telegram-mianfei-zhuce/">
+  <span class="tag">注册教程</span>
+  <b>Telegram免费注册：从零开始完成注册的全流程</b>
+  <p>不花钱注册 Telegram 的完整步骤：手机号准备、验证码接收、语言设置，以及注册后应当马上做的安全项。</p>
+</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 tgzhanghao.github.io · TG账号批发网</p>
+    <p>本站与 Telegram 官方无关联，内容仅供学习参考，请合规使用。</p>
+  </div>
+</footer>
+
+<div class="mobile-buy">
+  <div class="price">TG账号<b>现货直发</b></div>
+  <a href="https://shop.xinkonyun.cc/" target="_blank" rel="nofollow sponsored noopener noreferrer">立即购买</a>
+</div>
+
+<script>
+(function(){
+  var bar=document.getElementById('bar');
+  function upd(){
+    var h=document.documentElement, max=h.scrollHeight-h.clientHeight;
+    if(bar) bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';
+  }
+  window.addEventListener('scroll',upd,{passive:true});
+  window.addEventListener('resize',upd);
+  upd();
+})();
+</script>
+</body>
+</html>
